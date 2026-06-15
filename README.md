@@ -2,16 +2,23 @@
 
 Backend / platform engineer based in Singapore.
 
-I build backend systems, AI-assisted developer workflows, and local-first productivity tools. My current work is centered on making AI coding workflows more resumable, inspectable, and evaluator-gated while keeping product experiments practical enough to run locally.
+I build backend systems, browser extensions, AI-assisted developer workflows, and local-first productivity tools. My current work is centered on practical AI workflows: products that understand pages, preserve local context, and keep long-running agent work inspectable and recoverable.
 
 ## Current Focus
 
 - Backend systems in Go and TypeScript
+- Browser extensions and workflow automation
 - AI-native software development workflows
 - Agent harnesses, evaluators, and resumable coding loops
 - Local-first AI applications and personal automation
 
 ## Featured Work
+
+### [VisaPilot](https://visa-pilot.github.io/)
+
+A published browser extension for visa and arrival-card forms, with page understanding, guided filling, human-in-the-loop suggestions, local browser storage, and Chrome Web Store plus Edge Add-ons distribution.
+
+[Website](https://visa-pilot.github.io/) · [Chrome Web Store](https://chromewebstore.google.com/detail/visapilot/bckkbhikcbpnmackbcakigkgjmlofhjd) · [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/visapilot/jihoainpnmdeficfplnebeebpmjjcpag)
 
 ### [AI Agent Harness Template](https://github.com/yanqian/ai-agent-harness-template)
 
