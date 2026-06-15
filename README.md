@@ -11,28 +11,24 @@ I build backend systems, AI-assisted developer workflows, and local-first produc
 - Agent harnesses, evaluators, and resumable coding loops
 - Local-first AI applications and personal automation
 
-## Selected Projects
+## Featured Work
 
-### AI Agent Harness Template
+### [AI Agent Harness Template](https://github.com/yanqian/ai-agent-harness-template)
 
 A repository-state protocol that makes long-running AI coding projects resumable, auditable, and evaluator-gated across Codex, Claude Code, Cursor Agent, and similar tools.
 
-### Gentle Memories
+### [Gentle Memories](https://github.com/yanqian/gentle-memories-obsidian)
 
 A published Obsidian community plugin for rediscovering old journal notes, designed around local-first privacy boundaries and optional AI lead-ins.
 
-### Podcast Summarizer
-
-A local-first Go + React app for podcast ingestion, transcription, aligned summaries, and demo packaging with SQLite persistence.
-
-### AI Helloworld
-
-A Go backend and React frontend playground for AI product features: summarization, streaming responses, UV advice, Smart FAQ, Upload & Ask, auth, and local SQLite persistence.
-
-### Remote Agent Telegram Control Plane
+### [Remote Agent Telegram Control Plane](https://github.com/yanqian/agent-remote-tg)
 
 A Telegram-based control plane for trusted local Codex workflows with repository whitelisting, bounded task execution, approval flows, persisted runtime metadata, and logs.
 
+### [Table Tennis Ranking Model](https://github.com/yanqian/table-tennis-ranking)
+
+A transparent ranking model for table tennis players using Elo, head-to-head match data, and selection-value scoring.
+
 ## Writing
 
-I write about backend systems, AI coding workflows, and product engineering at [yanqian.github.io](https://yanqian.github.io).
+I write about backend systems, AI coding workflows, product engineering, and lessons from projects at [yanqian.github.io](https://yanqian.github.io).
