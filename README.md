@@ -25,10 +25,6 @@ A published Obsidian community plugin for rediscovering old journal notes, desig
 
 A Telegram-based control plane for trusted local Codex workflows with repository whitelisting, bounded task execution, approval flows, persisted runtime metadata, and logs.
 
-### [Table Tennis Ranking Model](https://github.com/yanqian/table-tennis-ranking)
-
-A transparent ranking model for table tennis players using Elo, head-to-head match data, and selection-value scoring.
-
 ## Writing
 
 I write about backend systems, AI coding workflows, product engineering, and lessons from projects at [yanqian.github.io](https://yanqian.github.io).
