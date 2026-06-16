@@ -1,16 +1,16 @@
 # Armstrong Yan
 
-Backend / platform engineer based in Singapore.
+Senior backend / platform engineer based in Singapore.
 
-I build backend systems, browser extensions, AI-assisted developer workflows, and local-first productivity tools. My current work is centered on practical AI workflows: products that understand pages, preserve local context, and keep long-running agent work inspectable and recoverable.
+I build Go and TypeScript systems, browser extensions, AI-assisted developer workflows, and local-first productivity tools. Recent work has focused on practical AI products: tools that understand web pages, preserve local context, and keep long-running agent work inspectable, resumable, and recoverable.
 
 ## Current Focus
 
-- Backend systems in Go and TypeScript
-- Browser extensions and workflow automation
-- AI-native software development workflows
+- Backend and platform engineering in Go and TypeScript
+- Developer tooling, browser extensions, and workflow automation
+- AI-assisted software development workflows
 - Agent harnesses, evaluators, and resumable coding loops
-- Local-first AI applications and personal automation
+- Local-first AI applications with explicit privacy boundaries
 
 ## Featured Work
 
@@ -22,15 +22,15 @@ A published browser extension for visa and arrival-card forms, with page underst
 
 ### [AI Agent Harness Template](https://github.com/yanqian/ai-agent-harness-template)
 
-A repository-state protocol that makes long-running AI coding projects resumable, auditable, and evaluator-gated across Codex, Claude Code, Cursor Agent, and similar tools.
+A CI-tested repository-state protocol that makes long-running AI coding projects resumable, auditable, and evaluator-gated across Codex, Claude Code, Cursor Agent, and similar tools.
 
 ### [Gentle Memories](https://github.com/yanqian/gentle-memories-obsidian)
 
-A published Obsidian community plugin for rediscovering old journal notes, designed around local-first privacy boundaries and optional AI lead-ins.
+A published Obsidian community plugin for rediscovering old journal notes, designed around local-first privacy boundaries, optional AI lead-ins, screenshots, and release automation.
 
 ### [Remote Agent Telegram Control Plane](https://github.com/yanqian/agent-remote-tg)
 
-A Telegram-based control plane for trusted local Codex workflows with repository whitelisting, bounded task execution, approval flows, persisted runtime metadata, and logs.
+A Telegram-based control plane for trusted local Codex workflows with repository whitelisting, bounded task execution, approval flows, persisted runtime metadata, and operational logs.
 
 ## Writing
 
