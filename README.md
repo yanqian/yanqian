@@ -14,19 +14,21 @@ I build Go and TypeScript systems, browser extensions, AI-assisted developer wor
 
 ## Featured Work
 
+### [AI Agent Harness Template](https://github.com/yanqian/ai-agent-harness-template)
+
+A CI-tested repository-state protocol that makes long-running AI coding projects resumable, auditable, and evaluator-gated across Codex, Claude Code, Cursor Agent, and similar tools.
+
+### [Hey Jarvis](https://github.com/yanqian/hey-jarvis)
+
+A developer-run macOS voice assistant with local wake-word detection, OpenAI-backed answers, safe local/provider tools, Realtime conversation support, a Tauri app shell, internal Apple Silicon release packaging, and public demo evidence.
+
+[Project Story](https://yanqian.github.io/posts/publish/building-hey-jarvis/) · [Demo](https://www.youtube.com/watch?v=Cpv3dhFmS3M) · [Release](https://github.com/yanqian/hey-jarvis/releases/tag/v0.1.0-internal)
+
 ### [VisaPilot](https://visa-pilot.github.io/)
 
 A published browser extension for visa and arrival-card forms, with page understanding, guided filling, human-in-the-loop suggestions, local browser storage, and Chrome Web Store plus Edge Add-ons distribution.
 
 [Website](https://visa-pilot.github.io/) · [Chrome Web Store](https://chromewebstore.google.com/detail/visapilot/bckkbhikcbpnmackbcakigkgjmlofhjd) · [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/visapilot/jihoainpnmdeficfplnebeebpmjjcpag)
-
-### [AI Agent Harness Template](https://github.com/yanqian/ai-agent-harness-template)
-
-A CI-tested repository-state protocol that makes long-running AI coding projects resumable, auditable, and evaluator-gated across Codex, Claude Code, Cursor Agent, and similar tools.
-
-### [Gentle Memories](https://github.com/yanqian/gentle-memories-obsidian)
-
-A published Obsidian community plugin for rediscovering old journal notes, designed around local-first privacy boundaries, optional AI lead-ins, screenshots, and release automation.
 
 ### [Remote Agent Telegram Control Plane](https://github.com/yanqian/agent-remote-tg)
 
